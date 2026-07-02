@@ -1,0 +1,35 @@
+# ==========================================
+# Gitignore para Generador de Etiquetas MDU
+# ==========================================
+
+# Hojas de datos e inventarios (Evitar subir datos reales de la empresa)
+*.xlsx
+*.xls
+*.csv
+*.ods
+
+# Archivos temporales o respaldos de Excel
+~$*.xlsx
+~$*.xls
+
+# Archivos del Sistema Operativo
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Configuraciones de Entornos de Desarrollo (IDEs)
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Posibles logs o dependencias futuras si se añade un entorno Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
